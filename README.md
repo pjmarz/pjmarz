@@ -26,10 +26,3 @@ See how I automate household routines and catch missed jobs.
 </td>
 </tr>
 </table>
-
-<details>
-<summary>My original profile artwork</summary>
-
-<img src="assets/original.svg" width="360" alt="GIR drawn with Braille characters">
-
-</details>
